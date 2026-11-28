@@ -31,7 +31,5 @@ Estudiante de **Ingeniería de Sistemas** en la **Universidad del Magdalena** (S
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ---
-![GitHub Stats Card](https://ghstats.dev/api/card?username=aroyero17&theme=tokyonight)
 
----
 
